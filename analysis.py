@@ -2,7 +2,7 @@
 Sales Data Analysis
 --------------------
 Loads sales_data.csv, computes KPIs, generates charts.
-Run: python src/analysis.py
+Run: python analysis.py
 Colab: works out of the box after !git clone, no changes needed.
 """
 
@@ -10,8 +10,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import os
 
-DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "sales_data.csv")
-OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "output")
+DATA_PATH = os.path.join(os.path.dirname(__file__), "sales_data.csv")
+OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "output")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 

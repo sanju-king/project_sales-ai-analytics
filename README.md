@@ -1,6 +1,6 @@
 # 📊 Sales Data Analytics + AI Insights Generator
 
-A end-to-end data analytics project that combines **Data Science, Python, and Generative AI**
+An end-to-end data analytics project that combines **Data Science, Python, and Generative AI**
 to turn raw sales data into charts, KPIs, and an AI-written business insights report.
 
 Built to demonstrate skills in: Data Analysis (Pandas), Data Visualization (Matplotlib),
@@ -20,46 +20,45 @@ Prompt Engineering, and LLM API integration (Claude API).
 
 ## 📁 Project Structure
 ```
-sales-ai-analytics/
-├── data/
-│   └── sales_data.csv          # Raw dataset
-├── src/
-│   ├── analysis.py             # EDA, KPIs, chart generation
-│   └── insights_generator.py   # AI-powered insights report
-├── output/                     # Generated charts + reports (created on run)
-├── Sales_AI_Analytics.ipynb    # Google Colab notebook
+project_sales-ai-analytics/
+├── sales_data.csv            # Synthetic sales dataset (1,500 rows)
+├── analysis.py               # EDA, KPI calculation, chart generation
+├── insights_generator.py     # LLM-powered insights report (Claude API)
+├── Sales_AI_Analytics.ipynb  # Colab notebook (runs both scripts)
+├── output/                   # Charts, KPIs and report (created on run)
 ├── requirements.txt
-└── README.md
+└── LICENSE
 ```
 
 ---
 
 ## 🛠️ Setup & Run Locally
 ```bash
-git clone https://github.com/YOUR_USERNAME/sales-ai-analytics.git
-cd sales-ai-analytics
+git clone https://github.com/sanju-king/project_sales-ai-analytics.git
+cd project_sales-ai-analytics
 pip install -r requirements.txt
 
 # Step 1: Run analysis
-python src/analysis.py
+python analysis.py
 
 # Step 2 (optional): Generate AI insights (needs Anthropic API key)
 export ANTHROPIC_API_KEY="your-key-here"
-python src/insights_generator.py
+python insights_generator.py
 ```
 
 ## ▶️ Run in Google Colab
 Click below or open `Sales_AI_Analytics.ipynb` in Colab and run all cells:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/sales-ai-analytics/blob/main/Sales_AI_Analytics.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sanju-king/project_sales-ai-analytics/blob/main/Sales_AI_Analytics.ipynb)
 
 ---
 
-## 📈 Sample Output
-- `output/revenue_by_region.png`
-- `output/monthly_revenue_trend.png`
-- `output/revenue_by_product.png`
-- `output/ai_insights_report.md`
+## 📈 Output
+
+Running both scripts creates an `output/` folder with:
+- `revenue_by_region.png`, `monthly_revenue_trend.png`, `revenue_by_product.png`
+- `kpi_summary.csv`: the KPIs passed to the language model
+- `ai_insights_report.md`: the insights report (rule-based fallback if no API key is set)
 
 ---
 

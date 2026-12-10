@@ -7,12 +7,12 @@ raw KPI numbers into a plain-English business insights report.
 Setup:
   1. pip install -r requirements.txt
   2. Set your API key:  export ANTHROPIC_API_KEY="your-key-here"
-  3. Run: python src/insights_generator.py
+  3. Run: python insights_generator.py
 
 Colab:
   import os
   os.environ["ANTHROPIC_API_KEY"] = "your-key-here"
-  !python src/insights_generator.py
+  !python insights_generator.py
 
 If no API key is set, the script falls back to a rule-based
 summary so the project still runs end-to-end without a paid key.
@@ -21,7 +21,7 @@ summary so the project still runs end-to-end without a paid key.
 import os
 import pandas as pd
 
-OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "output")
+OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "output")
 KPI_PATH = os.path.join(OUTPUT_DIR, "kpi_summary.csv")
 REPORT_PATH = os.path.join(OUTPUT_DIR, "ai_insights_report.md")
 
